@@ -50,9 +50,9 @@ real-world problems with code, learning new technologies, and contributing to op
 
 ## 📈 GitHub Stats
 
-![B-X-Y's GitHub stats](https://github-readme-stats.vercel.app/api?username=B-X-Y&show_icons=true&theme=radical&card_width=450)
+![B-X-Y's GitHub stats](https://github-stats-extended.vercel.app/api?username=B-X-Y&show_icons=true&theme=radical&card_width=450)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=B-X-Y&layout=compact&theme=radical&card_width=450)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=B-X-Y&layout=compact&theme=radical&card_width=450)
 
 [//]: # (---)
 
