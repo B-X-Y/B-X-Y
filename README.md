@@ -20,31 +20,26 @@ real-world problems with code, learning new technologies, and contributing to op
 
 ## 🧰 Tech Stack
 
-**Languages:**  
+**Programming Languages:**  
 `Python` `Java`
 
-**Frameworks & Tools:**  
-`Flask`
+**Backend Development:**  
+`Flask` `FastAPI` `MySQL`
 
-[//]: # (**Frontend:**)
+**AI:**  
+`PyTorch` `TensorBoard` `YOLO` `OpenCV` `Gymnasium` `MuJoCo`
 
-[//]: # (`React` `TailwindCSS`)
+**Data Analysis & Visualization:**  
+`NumPy` `pandas` `Matplotlib`
 
-**Databases:**  
-`MySQL`
+**Systems & Deployment:**  
+`Ubuntu` `Bash` `SSH` `Docker` `Docker Compose` `Nginx` `GitHub Actions`
 
-**DevOps:**  
-`Docker` `GitHub Actions` `Nginx`
-
-[//]: # (**Testing & API:**  )
-
-[//]: # (`Postman`)
+**Development Tools:**  
+`Git` `Jupyter Notebook` `Neovim` `Codex` `Chrome DevTools`
 
 **Cloud:**  
 `AliCloud` `Tencent Cloud`
-
-**Version Control:**  
-`Git` `GitHub`
 
 ---
 
