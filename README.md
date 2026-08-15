@@ -9,8 +9,8 @@ real-world problems with code, learning new technologies, and contributing to op
 
 ## 🚀 About Me
 
-- 🔭 I’m currently working on: **Reinforcement Learning**
-- 🌱 I’m learning: **Game Development and Game Modification**
+- 🔭 I’m currently working on: **OI**
+- 🌱 I’m learning: **Algorithms**
 - 💬 Ask me about: **Anything**
 - 📫 Reach me at: **[B-X-Y.com](https://b-x-y.com)**
 
@@ -21,7 +21,7 @@ real-world problems with code, learning new technologies, and contributing to op
 ## 🧰 Tech Stack
 
 **Programming Languages:**  
-`Python` `Java`
+`Python` `Java` `C++`
 
 **Backend Development:**  
 `Flask` `FastAPI` `MySQL`
