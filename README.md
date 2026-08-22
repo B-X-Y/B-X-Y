@@ -20,28 +20,10 @@ real-world problems with code, learning new technologies, and contributing to op
 
 ## 🧰 Tech Stack
 
-**Programming Languages:**  
-`Python` `Java` `C++`
+[![David's Tech Stack](https://skillicons.dev/icons?i=cpp,py,java,pytorch,opencv,fastapi,flask,mysql,docker,linux,ubuntu,bash,nginx,git,githubactions,neovim&perline=8)](https://skillicons.dev)
 
-**Backend Development:**  
-`Flask` `FastAPI` `MySQL`
-
-**AI:**  
-`PyTorch` `TensorBoard` `YOLO` `OpenCV` `Gymnasium` `MuJoCo`
-
-**Data Analysis & Visualization:**  
-`NumPy` `pandas` `Matplotlib`
-
-**Systems & Deployment:**  
-`Ubuntu` `Bash` `SSH` `Docker` `Docker Compose` `Nginx` `GitHub Actions`
-
-**Development Tools:**  
-`Git` `Jupyter Notebook` `Neovim` `Codex` `Chrome DevTools`
-
-**Cloud:**  
-`AliCloud` `Tencent Cloud`
-
----
+**AI & Data:** YOLO · Gymnasium · MuJoCo · TensorBoard · NumPy · pandas · Matplotlib  
+**Infrastructure:** Docker Compose · SSH · Jupyter Notebook
 
 ## 📈 GitHub Stats
 
