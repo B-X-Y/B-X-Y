@@ -47,3 +47,8 @@ This Flask app uses liblouis to translate the text and OpenSCAD to model the rai
 
 <img src="https://github-stats-extended.vercel.app/api?username=B-X-Y&amp;show_icons=true&amp;theme=radical&amp;card_width=450" width="380" alt="David's GitHub activity">
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=B-X-Y&amp;layout=compact&amp;theme=radical&amp;card_width=340" width="340" alt="Most used languages in David's public repositories">
+
+![1,545 contributions across 150 active days, with a 27-day streak and a daily high of 126](assets/contributions.svg)
+![3 merged, 1 open and 1 closed pull request, plus 2 open and 2 closed issues](assets/followup.svg)
+
+<sub>Activity snapshot from December 12, 2026 · Generated with <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a></sub>

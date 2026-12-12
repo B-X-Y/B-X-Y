@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340" height="210" viewBox="0 0 340 210" role="img" aria-labelledby="title desc">
+<title id="title">Pull requests &amp; issues</title>
+<desc id="desc">Public work by B-X-Y on 2026-12-12. Pull requests include 3 merged, 1 open and 1 closed without merging. Issues include 2 closed and 2 open.</desc>
+<!-- Generated using https://github.com/lowlighter/metrics/tree/v3.34
+MIT License
+
+Copyright (c) 2020-present lowlighter
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<rect x=".5" y=".5" width="339" height="209" rx="4" fill="#141321" stroke="#c7c6ce"/>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<text x="20" y="30" font-size="16" font-weight="650" fill="#fe428e" text-anchor="start">Pull requests &amp; issues</text>
+<text x="320" y="29" font-size="11" font-weight="500" fill="#c5bfd8" text-anchor="end">Dec 12, 2026</text>
+<text x="20" y="61" font-size="14" font-weight="600" fill="#a9fef7" text-anchor="start">Pull requests</text>
+<text x="320" y="61" font-size="15" font-weight="650" fill="#f2efff" text-anchor="end">5</text>
+<rect x="20" y="71" width="178" height="11" rx="3" fill="#b490ff"/>
+<circle cx="24" cy="98" r="4" fill="#b490ff"/>
+<text x="34" y="102" font-size="12" font-weight="500" fill="#e5e2f7" text-anchor="start">3 merged</text>
+<rect x="200" y="71" width="58" height="11" rx="3" fill="#48d5aa"/>
+<circle cx="129" cy="98" r="4" fill="#48d5aa"/>
+<text x="139" y="102" font-size="12" font-weight="500" fill="#e5e2f7" text-anchor="start">1 open</text>
+<rect x="260" y="71" width="60" height="11" rx="3" fill="#ff9180"/>
+<circle cx="234" cy="98" r="4" fill="#ff9180"/>
+<text x="244" y="102" font-size="12" font-weight="500" fill="#e5e2f7" text-anchor="start">1 closed</text>
+<text x="20" y="138" font-size="14" font-weight="600" fill="#a9fef7" text-anchor="start">Issues</text>
+<text x="320" y="138" font-size="15" font-weight="650" fill="#f2efff" text-anchor="end">4</text>
+<rect x="20" y="148" width="148" height="11" rx="3" fill="#ff9180"/>
+<circle cx="24" cy="175" r="4" fill="#ff9180"/>
+<text x="34" y="179" font-size="12" font-weight="500" fill="#e5e2f7" text-anchor="start">2 closed</text>
+<rect x="170" y="148" width="150" height="11" rx="3" fill="#48d5aa"/>
+<circle cx="174" cy="175" r="4" fill="#48d5aa"/>
+<text x="184" y="179" font-size="12" font-weight="500" fill="#e5e2f7" text-anchor="start">2 open</text>
+<path d="M20 119h300" stroke="#343249"/>
+</g>
+</svg>
