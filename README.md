@@ -1,58 +1,49 @@
+![A little pixel robot says “⠓⠑⠇⠇⠕” above a moonlit city](assets/skyline.svg)
+
 # 👋 Hi, I'm David
 
-💻 **Developer | Lifelong Learner**
+[![B-X-Y.com](https://img.shields.io/badge/b--x--y.com-193656?style=for-the-badge&logo=astro&logoColor=71E7FA)](https://b-x-y.com)
+[![My merged OI Wiki pull requests](https://img.shields.io/github/issues-search?query=repo%3AOI-wiki%2FOI-wiki%20is%3Apr%20is%3Amerged%20author%3AB-X-Y&style=for-the-badge&logo=github&logoColor=FFB2D7&label=OI%20Wiki%20PRs&labelColor=382858&color=9452B4)](https://github.com/OI-wiki/OI-wiki/pulls?q=is%3Apr+is%3Amerged+author%3AB-X-Y)
 
-Welcome to my GitHub profile! I’m passionate about building clean, efficient, and scalable projects. I enjoy solving
-real-world problems with code, learning new technologies, and contributing to open-source projects.
+I build desktop apps in **Rust** and web tools in **Python**. I use **C++** to study algorithms
+and practice competitive programming (OI). I’m also learning **Java**.
 
----
+<details>
+<summary>💬 What’s the little robot saying?</summary>
 
-## 🚀 About Me
+**⠓⠑⠇⠇⠕** spells **hello** in braille. The matching dots **⠇⠇** give away the double **l**.
 
-- 🔭 I’m currently working on: **OI**
-- 🌱 I’m learning: **Algorithms**
-- 💬 Ask me about: **Anything**
-- 📫 Reach me at: **[B-X-Y.com](https://b-x-y.com)**
+</details>
 
-[//]: # (- ⚡ Fun fact: **[Something Interesting About You]**)
+## 🚀 Featured projects
 
----
+### <img src="https://raw.githubusercontent.com/B-X-Y/unlost/main/desktop/icons/icon.svg" width="24" alt=""> [Unlost](https://github.com/B-X-Y/unlost) [![Unlost CI](https://img.shields.io/github/actions/workflow/status/B-X-Y/unlost/ci.yml?branch=main&logo=githubactions&logoColor=B0E7FF&label=CI&labelColor=252744)](https://github.com/B-X-Y/unlost/actions/workflows/ci.yml)
 
-## 🧰 Tech Stack
+📸 I built Unlost so photographers can check their backups before formatting a memory card.
+The [desktop app and CLI](https://unlost.dev) use the same Rust engine to find missing,
+truncated, or corrupted files. Both work offline.
 
-[![David's Tech Stack](https://skillicons.dev/icons?i=cpp,py,java,pytorch,opencv,fastapi,flask,mysql,docker,linux,ubuntu,bash,nginx,git,githubactions,neovim&perline=8)](https://skillicons.dev)
+### <img src="https://raw.githubusercontent.com/B-X-Y/NeuroMatrix3D/main/assets/icon-dark.svg" width="24" alt=""> [NeuroMatrix3D](https://github.com/B-X-Y/NeuroMatrix3D) [![NeuroMatrix3D CI](https://img.shields.io/github/actions/workflow/status/B-X-Y/NeuroMatrix3D/ci.yaml?branch=main&logo=githubactions&logoColor=B0E7FF&label=CI&labelColor=252744)](https://github.com/B-X-Y/NeuroMatrix3D/actions/workflows/ci.yaml)
 
-**AI & Data:** YOLO · Gymnasium · MuJoCo · TensorBoard · NumPy · pandas · Matplotlib  
-**Infrastructure:** Docker Compose · SSH · Jupyter Notebook
+🖨️ Type a sentence, preview it in contracted English braille, and download an STL file for 3D printing.
+This Flask app uses liblouis to translate the text and OpenSCAD to model the raised dots.
 
-## 📈 GitHub Stats
+## 🛠️ I am working on
 
-![B-X-Y's GitHub stats](https://github-stats-extended.vercel.app/api?username=B-X-Y&show_icons=true&theme=radical&card_width=450)
+- 🎮 **Single-player open-world game** · Prototyping maps and exploration mechanics.
+- 🧱 **Minecraft** · Building a mod for in-game bots.
+- 🌍 **Memoryscape** · Turning photos into floating 3D islands you can visit from a globe.
+- 🔍 **Perfctl malware analysis** · Reconstructing infections from the traces Perfctl leaves on Linux servers.
+- 🍯 **Cowrie honeypot analysis** · Looking for patterns in the timing of SSH sessions.
 
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=B-X-Y&layout=compact&theme=radical&card_width=450)
+## 🧰 Tech stack
 
-[//]: # (---)
+[![Rust, Python, C++, Java, JavaScript, Tauri, Flask, FastAPI, Astro, MySQL, PyTorch, OpenCV, Docker, Linux, Ubuntu, Bash, Nginx, Git, GitHub Actions, and Neovim](https://skillicons.dev/icons?i=rust,py,cpp,java,js,tauri,flask,fastapi,astro,mysql,pytorch,opencv,docker,linux,ubuntu,bash,nginx,git,githubactions,neovim&perline=10)](https://skillicons.dev)
 
-[//]: # ()
+- **AI and data** · YOLO, Gymnasium, MuJoCo, TensorBoard, NumPy, pandas, Matplotlib, Jupyter Notebook
+- **Infrastructure** · Docker Compose, SSH
 
-[//]: # (## 🏆 Featured Projects)
+## 📈 GitHub stats
 
-[//]: # (- 🔹 [**Project Name**]&#40;https://github.com/YourUsername/ProjectName&#41; — short description of what it does.)
-
-[//]: # (- 🔹 [**Another Project**]&#40;https://github.com/YourUsername/AnotherProject&#41; — short description of what it does.)
-
-[//]: # (---)
-
-[//]: # ()
-
-[//]: # (## 🌐 Connect With Me)
-
-[//]: # ([![LinkedIn]&#40;https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin&logoColor=white&#41;]&#40;https://linkedin.com/in/YourProfile&#41;)
-
-[//]: # ([![Portfolio]&#40;https://img.shields.io/badge/Portfolio-black?style=flat&logo=github&logoColor=white&#41;]&#40;https://yourportfolio.com&#41;)
-
-[//]: # ([![Twitter]&#40;https://img.shields.io/badge/Twitter-1DA1F2?style=flat&logo=twitter&logoColor=white&#41;]&#40;https://twitter.com/YourHandle&#41;)
-
----
-
-⭐️ *Thanks for visiting! Feel free to explore my repositories and reach out if you’d like to collaborate.*
+<img src="https://github-stats-extended.vercel.app/api?username=B-X-Y&amp;show_icons=true&amp;theme=radical&amp;card_width=450" width="380" alt="David's GitHub activity">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=B-X-Y&amp;layout=compact&amp;theme=radical&amp;card_width=340" width="340" alt="Most used languages in David's public repositories">
