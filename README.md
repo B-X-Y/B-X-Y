@@ -30,6 +30,7 @@ This Flask app uses liblouis to translate the text and OpenSCAD to model the rai
 
 ## 🛠️ I am working on
 
+- 🚩 **Capture the Flag (CTF)** · Solving security challenges and building practical skills.
 - 🎮 **Single-player open-world game** · Prototyping maps and exploration mechanics.
 - 🧱 **Minecraft** · Building a mod for in-game bots.
 - 🌍 **Memoryscape** · Turning photos into floating 3D islands you can visit from a globe.
